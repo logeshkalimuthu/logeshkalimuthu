@@ -66,7 +66,21 @@ def snapshot():
             subject = commit["message"].partition("\n")[0].strip() or "View commit"
             date = commit["committer"]["date"]
             changes.append((date, name, entry["sha"], subject))
-    return languages, sorted(changes, reverse=True)[:2]
+    return languages, distinct_updates(changes)
+
+
+def distinct_updates(changes):
+    """Show a shared fix only once, linking to its most recent commit."""
+    selected = []
+    seen = set()
+    for change in sorted(changes, reverse=True):
+        subject = " ".join(change[3].casefold().split())
+        if subject not in seen:
+            seen.add(subject)
+            selected.append(change)
+            if len(selected) == 2:
+                break
+    return selected
 
 
 def chart(languages):

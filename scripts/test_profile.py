@@ -6,6 +6,14 @@ import refresh
 
 
 class ProfileTests(unittest.TestCase):
+    def test_shared_fix_appears_once(self):
+        latest = ("2026-02-03", "one", "a", "Check startup")
+        duplicate = ("2026-02-02", "two", "b", "Check  startup")
+        earlier = ("2026-02-01", "one", "c", "Add tests")
+        self.assertEqual(
+            refresh.distinct_updates([earlier, duplicate, latest]), [latest, earlier]
+        )
+
     def test_only_owned_public_projects(self):
         project = {
             "owner": {"login": refresh.OWNER},
