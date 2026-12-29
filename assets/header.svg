@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="292" viewBox="0 0 1080 292" role="img" aria-labelledby="title desc">
+  <title id="title">Logesh · Backend and cloud engineering</title>
+  <desc id="desc">A mint green parcel floats above two blue server layers connected by circuit traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2=".35">
+      <stop stop-color="#091327"/><stop offset=".49" stop-color="#0c1a36"/><stop offset="1" stop-color="#102856"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#267efd" stop-opacity=".36"/><stop offset="1" stop-color="#3673ec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lid" x2=".8" y2="1">
+      <stop stop-color="#4778e0"/><stop offset=".55" stop-color="#284db1"/><stop offset="1" stop-color="#183373"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".9" y2=".3">
+      <stop stop-color="#3764e8"/><stop offset="1" stop-color="#203f9d"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6cf6d5"/><stop offset="1" stop-color="#29caad"/>
+    </linearGradient>
+    <linearGradient id="right" x2="1" y2=".7">
+      <stop stop-color="#1cbcae"/><stop offset="1" stop-color="#078891"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#79adfa" opacity=".24"/>
+    </pattern>
+    <pattern id="grid" width="76" height="38" patternUnits="userSpaceOnUse">
+      <path d="M0 0 76 38M0 38 76 0" fill="none" stroke="#74baff" stroke-opacity=".13" stroke-width=".85"/>
+    </pattern>
+    <linearGradient id="maskGradient">
+      <stop offset=".32"/><stop offset=".76" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1080" height="292" fill="url(#maskGradient)"/></mask>
+    <clipPath id="round"><rect width="1080" height="292" rx="22"/></clipPath>
+    <g id="server" stroke-linejoin="round" stroke-width="1.5">
+      <path d="M-122 0v21q0 5 6 8L-8 83q8 4 16 0l108-54q6-3 6-8V0" fill="#132969" stroke="#567cdb"/>
+      <path d="M-122 0v21q0 5 6 8L-8 83q4 2 8 2V60Z" fill="url(#front)"/>
+      <path d="M-116-6 -8-60q8-4 16 0L116-6q12 6 0 12L8 60q-8 4-16 0L-116 6q-12-6 0-12Z" fill="url(#lid)" stroke="#82aeff"/>
+      <path d="M-93 0 0-46.5 93 0 0 46.5Z" stroke="#89b3ff" fill="#112761" opacity=".8"/>
+      <path d="M-104 23l6 3m6 3 6 3m6 3 6 3" stroke="#8dffde" stroke-width="4" stroke-linecap="round"/>
+      <path d="M20 61l48-24" stroke="#081839" stroke-width="6" stroke-linecap="round"/>
+      <path d="M20 61l28-14" stroke="#77c8ff" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M87 24v7m6-10v7m6-10v7m6-10v7" stroke="#789cf4" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+    <path id="wire" d="M523 257l112-56v-30l115-57m138 45 92 46 119-60M589 21l88 44v25l99 49m80-19 109-54v-29l90-45"/>
+    <g id="pin"><circle r="8" fill="#0e254d" stroke="#5585ed" stroke-width="1.5"/><circle r="3" fill="#6cf8d3"/></g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: flow 7s linear infinite; }
+        @keyframes flow { to { stroke-dashoffset: -336; } }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1080" height="292" fill="url(#bg)"/>
+    <ellipse cx="814" cy="170" rx="343" ry="227" fill="url(#halo)"/>
+    <rect width="1080" height="292" fill="url(#dots)" opacity=".56"/>
+    <rect width="1080" height="292" fill="url(#grid)" mask="url(#fade)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M498 197l91-45v-30l63-32m-8 220 68-34v-36l103-52m100-55 86-43V66l101-50M1088 267l-74-37-35 18-106-53M693-15l58 29v46" stroke="#528bf8" stroke-width="1.5" opacity=".6"/>
+      <use xlink:href="#wire" stroke="#4979dd" stroke-width="2"/>
+      <use xlink:href="#wire" class="pulse" stroke="#79ffe1" stroke-width="3" stroke-dasharray="15 153"/>
+    </g>
+    <use xlink:href="#pin" x="635" y="201"/><use xlink:href="#pin" x="980" y="205"/>
+    <use xlink:href="#pin" x="677" y="65"/><use xlink:href="#pin" x="965" y="66"/>
+    <use xlink:href="#pin" x="589" y="122"/><use xlink:href="#pin" x="979" y="248"/>
+    <g transform="translate(817 0)">
+      <path d="M-136 216 0 148 136 216 0 284Z" fill="#060f34" opacity=".42"/>
+      <use xlink:href="#server" y="178"/>
+      <use xlink:href="#server" y="141"/>
+      <path d="M-78 141 0 102 78 141 0 180Z" fill="#080f3b" opacity=".7"/>
+      <g stroke-linejoin="round" stroke-width="1.6">
+        <path d="M-68 61 0 27 68 61 0 95Z" fill="#9bffe2" stroke="#c8ffef"/>
+        <path d="M-68 61 0 95v68l-68-34Z" fill="url(#left)" stroke="#87fdd9"/>
+        <path d="M68 61 0 95v68l68-34Z" fill="url(#right)" stroke="#57e4c5"/>
+        <path d="M-44 49 24 83v23l6-6 5 1 6-5V74.5L-27 40.5Z" fill="#137780" opacity=".82"/>
+        <path d="M-57 94l32 16v24l-32-16Z" fill="#d9fff6"/>
+        <path d="M-52 102v13m4-11v13m3-11.5v13m5-10.5v13m3-11.5v13m5-10.5v13" stroke="#10767d" stroke-width="2.3"/>
+        <path d="M44 125v-12l-4 6m4-6 4 2m7 4v-12l-4 6m4-6 4 2" stroke="#8bffda" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g transform="translate(62 0)">
+      <path d="M3 48l12 10L3 68m22 0h19" stroke="#66f5cb" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="65" fill="#a9c2ec" font-family="Consolas, 'Liberation Mono', monospace" font-size="21" letter-spacing="1.5">@logeshkalimuthu</text>
+      <text x="-4" y="176" font-size="113" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="700" letter-spacing="-5" fill="#f6f9ff">Logesh<tspan fill="#66f5cb">.</tspan></text>
+      <text x="2" y="241" fill="#c3d8f6" font-family="Arial, 'Liberation Sans', sans-serif" font-size="34" letter-spacing="-.5">Backend &amp; cloud engineering</text>
+    </g>
+  </g>
+</svg>
