@@ -1,19 +1,31 @@
 ![Logesh · Backend and cloud engineering](assets/header.svg)
 
-I build APIs with **Python** and **Node.js**. I use **Terraform** to define infrastructure and **Kubernetes** to manage releases.
+I’m Logesh. I build **Python** services and work on **deployment engineering and cloud infrastructure**. My projects explore how to catch a bad release, estimate its cost and verify that a container can serve real requests.
 
 ## [ParcelGuard](https://github.com/logeshkalimuthu/parcelguard) &nbsp; [![Verify delivery](https://github.com/logeshkalimuthu/parcelguard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/logeshkalimuthu/parcelguard/actions/workflows/verify.yml)
 
 **What if a shipping API returns `200 OK` but charges ₹10 too much?**
 
-In my demo, a 30 kg express parcel from Chennai to Delhi should cost **₹1,708.64**. A faulty release quotes **₹1,718.64**. ParcelGuard checks the price after deployment, and Argo Rollouts sends traffic back to the previous version.
+A 30 kg express shipment from Chennai to Delhi should cost ₹1,708.64 in this demo. A faulty release quotes ₹1,718.64. An independent Python check catches the difference and **Argo Rollouts** routes traffic back to the previous version on **Kubernetes**.
 
-[Try the shipping calculator](https://logeshkalimuthu.github.io/parcelguard/) · [Read the five test cases](https://github.com/logeshkalimuthu/parcelguard/blob/main/verify.py) · [Explore the architecture](https://github.com/logeshkalimuthu/parcelguard/blob/main/docs/architecture.md)
+[Try the calculator](https://logeshkalimuthu.github.io/parcelguard/) · [See the rollback test](https://github.com/logeshkalimuthu/parcelguard/blob/main/scripts/cluster-test.sh) · [Inspect the Terraform tests](https://github.com/logeshkalimuthu/parcelguard/tree/main/infra/tests)
 
-## More projects
+## [CloudCost Gate](https://github.com/logeshkalimuthu/cloudcost-gate) &nbsp; [![Budget check](https://github.com/logeshkalimuthu/cloudcost-gate/actions/workflows/check.yml/badge.svg)](https://github.com/logeshkalimuthu/cloudcost-gate/actions/workflows/check.yml)
 
-- **[Library API](https://github.com/logeshkalimuthu/LIBRARY-BOOK-MANAGEMENT-API)** · An Express API for adding, finding, editing and removing books from an in-memory catalog.
-- **[Campus Lost & Found](https://github.com/logeshkalimuthu/campus-lost-found)** · A TypeScript form that pairs each lost item with the place it was last seen.
+**Would a third instance fit an $80 monthly budget?** In the [sample plan](https://github.com/logeshkalimuthu/cloudcost-gate/blob/main/plan.json), it raises the estimate from $73.40 to $102.60. A Python command-line tool flags the overrun in GitHub Actions before deployment.
+
+## [ShelfRelay](https://github.com/logeshkalimuthu/shelfrelay) &nbsp; [![API and container](https://github.com/logeshkalimuthu/shelfrelay/actions/workflows/check.yml/badge.svg)](https://github.com/logeshkalimuthu/shelfrelay/actions/workflows/check.yml)
+
+**Can two readers check out the same copy?** A single SQLite update lets one checkout succeed and returns `409 Conflict` for the other. [CI](https://github.com/logeshkalimuthu/shelfrelay/blob/main/.github/workflows/check.yml) builds the Docker image, starts the Flask API and verifies a write and a read.
+
+<details>
+<summary>More Python projects</summary>
+
+- [Campus Match](https://github.com/logeshkalimuthu/campus-match) pairs reports of lost and found items by location.
+- [Claim Desk](https://github.com/logeshkalimuthu/claim-desk) records pickups and prevents duplicate collection.
+- [Roster Rollout](https://github.com/logeshkalimuthu/roster-rollout) demonstrates a containerized contact directory with persistent storage.
+
+</details>
 
 ## Public activity
 
