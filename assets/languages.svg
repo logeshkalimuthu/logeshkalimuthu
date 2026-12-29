@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img">
-  <title>Public code by size in bytes · Python 33.9%, Shell 14.7%, HCL 14.1%, JavaScript 13.8%, Other 23.4%</title>
+  <title>Public code by size in bytes · Python 48.8%, HTML 12.3%, Shell 12.3%, HCL 11.8%, Other 14.7%</title>
   <rect width="900" height="130" rx="16" fill="#0c1a36"/>
   <clipPath id="bar"><rect x="23" y="19" width="854" height="10" rx="5"/></clipPath>
   <g font-family="Arial, Liberation Sans, sans-serif">
-    <rect x="23.00" y="19" width="289.87" height="10" fill="#66f5cb" clip-path="url(#bar)"/>
+    <rect x="23.00" y="19" width="416.85" height="10" fill="#66f5cb" clip-path="url(#bar)"/>
     <g transform="translate(24.0,0)">
       <circle cx="5" cy="58" r="5" fill="#66f5cb"/>
       <text x="19" y="65" fill="#d4e3fc" font-size="21.0">Python</text>
-      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">33.9%</text>
+      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">48.8%</text>
     </g>
-    <rect x="312.87" y="19" width="125.36" height="10" fill="#8cb8ff" clip-path="url(#bar)"/>
+    <rect x="439.85" y="19" width="105.26" height="10" fill="#8cb8ff" clip-path="url(#bar)"/>
     <g transform="translate(197.2,0)">
       <circle cx="5" cy="58" r="5" fill="#8cb8ff"/>
-      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">Shell</text>
-      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">14.7%</text>
+      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">HTML</text>
+      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">12.3%</text>
     </g>
-    <rect x="438.24" y="19" width="120.59" height="10" fill="#b8a1ff" clip-path="url(#bar)"/>
+    <rect x="545.11" y="19" width="105.12" height="10" fill="#b8a1ff" clip-path="url(#bar)"/>
     <g transform="translate(370.4,0)">
       <circle cx="5" cy="58" r="5" fill="#b8a1ff"/>
-      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">HCL</text>
-      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">14.1%</text>
+      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">Shell</text>
+      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">12.3%</text>
     </g>
-    <rect x="558.82" y="19" width="118.27" height="10" fill="#ffc58d" clip-path="url(#bar)"/>
+    <rect x="650.23" y="19" width="101.12" height="10" fill="#ffc58d" clip-path="url(#bar)"/>
     <g transform="translate(543.6,0)">
       <circle cx="5" cy="58" r="5" fill="#ffc58d"/>
-      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">JavaScript</text>
-      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">13.8%</text>
+      <text x="19" y="65" fill="#d4e3fc" font-size="21.0">HCL</text>
+      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">11.8%</text>
     </g>
-    <rect x="677.09" y="19" width="199.91" height="10" fill="#98a9c8" clip-path="url(#bar)"/>
+    <rect x="751.35" y="19" width="125.65" height="10" fill="#98a9c8" clip-path="url(#bar)"/>
     <g transform="translate(716.8,0)">
       <circle cx="5" cy="58" r="5" fill="#98a9c8"/>
       <text x="19" y="65" fill="#d4e3fc" font-size="21.0">Other</text>
-      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">23.4%</text>
+      <text y="106" fill="#f6f9ff" font-size="32" font-weight="bold">14.7%</text>
     </g>
   </g>
 </svg>

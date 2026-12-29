@@ -18,14 +18,17 @@ In my demo, a 30 kg express parcel from Chennai to Delhi should cost **₹1,708.
 ## Public activity
 
 <!-- activity:start -->
-**<a href="https://github.com/logeshkalimuthu/parcelguard">parcelguard</a>** · 27 Dec 2026
+**<a href="https://github.com/logeshkalimuthu/parcelguard">parcelguard</a>** · 29 Dec 2026
 
-- <a href="https://github.com/logeshkalimuthu/parcelguard/commit/834b4f1264d7479fe659a47854fe3245e38e7240">Remove package installer from runtime and convert browser checks to Python</a>
-- <a href="https://github.com/logeshkalimuthu/parcelguard/commit/76aa612564cc22c54aedfd367db60f0a0f98058b">Retry container readiness during Python startup and fix Windows Jenkins paths</a>
+- <a href="https://github.com/logeshkalimuthu/parcelguard/commit/ea0f1cd89a2f4f835a4765b58350ad8b20933a9a">Document the Python release lab and Kubernetes rollback evidence</a>
+
+**<a href="https://github.com/logeshkalimuthu/roster-rollout">roster-rollout</a>** · 29 Dec 2026
+
+- <a href="https://github.com/logeshkalimuthu/roster-rollout/commit/44ea684cd96a4cda6a13c3fa88974e8cce3dcf30">Replace the Node.js sample with a containerized Python directory API</a>
 
 Languages by code size across my public projects
 
-<img src="assets/languages.svg" alt="Public code by size in bytes · Python 33.9%, Shell 14.7%, HCL 14.1%, JavaScript 13.8%, Other 23.4%" width="100%">
+<img src="assets/languages.svg" alt="Public code by size in bytes · Python 48.8%, HTML 12.3%, Shell 12.3%, HCL 11.8%, Other 14.7%" width="100%">
 <!-- activity:end -->
 
 [All repositories](https://github.com/logeshkalimuthu?tab=repositories) · [Daily refresh](https://github.com/logeshkalimuthu/logeshkalimuthu/actions/workflows/profile.yml)
