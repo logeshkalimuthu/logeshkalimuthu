@@ -30,13 +30,13 @@ A 30 kg express shipment from Chennai to Delhi should cost ₹1,708.64 in this d
 ## Public activity
 
 <!-- activity:start -->
-**<a href="https://github.com/logeshkalimuthu/parcelguard">parcelguard</a>** · 29 Dec 2026
+**<a href="https://github.com/logeshkalimuthu/shelfrelay">shelfrelay</a>** · 29 Dec 2026
 
-- <a href="https://github.com/logeshkalimuthu/parcelguard/commit/ea0f1cd89a2f4f835a4765b58350ad8b20933a9a">Document the Python release lab and Kubernetes rollback evidence</a>
+- <a href="https://github.com/logeshkalimuthu/shelfrelay/commit/f9a764662408a5ac7c98a207f22c4d2a7bcc3652">Wait for Waitress startup and verify SQLite writes inside Docker</a>
 
 **<a href="https://github.com/logeshkalimuthu/roster-rollout">roster-rollout</a>** · 29 Dec 2026
 
-- <a href="https://github.com/logeshkalimuthu/roster-rollout/commit/44ea684cd96a4cda6a13c3fa88974e8cce3dcf30">Replace the Node.js sample with a containerized Python directory API</a>
+- <a href="https://github.com/logeshkalimuthu/roster-rollout/commit/60e62621a0af25e03084ba291de75d37517b3810">Wait for Waitress startup and verify SQLite writes inside Docker</a>
 
 Languages by code size across my public projects
 
